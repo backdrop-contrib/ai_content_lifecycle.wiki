@@ -1,5 +1,3 @@
-## AI Content Lifecycle
-
 Flag published pages that may need updating. Define what editors should review for each content type, then use AI to check pages and explain the flags.
 
 ## Requirements
